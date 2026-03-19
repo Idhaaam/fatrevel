@@ -1,0 +1,764 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@2.5.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <title>Tour</title>
+  </head>
+  <body>
+    <!-- start: Navbar -->
+    <nav>
+      <div class="container">
+        <div class="navbar-wrapper">
+          <a href="#">LARATOUR</a>
+          <div class="navbar-menu-wrapper">
+            <div class="navbar-menu-header">
+              <div class="navbar-menu-title">Menu</div>
+              <a href="#" data-dismiss="navbar-menu" class="navbar-menu-close"
+                >&times;</a
+              >
+            </div>
+            <ul class="navbar-menu">
+              <li>
+                <a
+                  href="#"
+                  data-toggle="navbar-submenu"
+                  data-target="#destinations"
+                  >Destinations <i class="ri-arrow-down-s-line"></i
+                ></a>
+                <div class="navbar-submenu-wrapper">
+                  <div class="navbar-submenu-menu-wrapper" id="destinations">
+                    <div class="navbar-submenu-header">
+                      <a
+                        href="#"
+                        data-dismiss="navbar-submenu"
+                        class="navbar-submenu-back"
+                        >Back</a
+                      >
+                      <a
+                        href="#"
+                        data-dismiss="navbar-menu"
+                        class="navbar-menu-close"
+                        >&times;</a
+                      >
+                    </div>
+                    <ul class="navbar-submenu-menu">
+                      <li>
+                        <a
+                          href="#"
+                          data-toggle="navbar-submenu-content navbar-submenu"
+                          data-target="#destination-asia"
+                          class="active"
+                          >Asia <i class="ri-arrow-right-s-line"></i
+                        ></a>
+                      </li>
+                      <li>
+                        <a
+                          href="#"
+                          data-toggle="navbar-submenu-content navbar-submenu"
+                          data-target="#destination-africa"
+                          >Africa <i class="ri-arrow-right-s-line"></i
+                        ></a>
+                      </li>
+                      <li>
+                        <a
+                          href="#"
+                          data-toggle="navbar-submenu-content navbar-submenu"
+                          data-target="#destination-europe"
+                          >Europe <i class="ri-arrow-right-s-line"></i
+                        ></a>
+                      </li>
+                    </ul>
+                  </div>
+                  <div
+                    class="navbar-submenu-content-wrapper active"
+                    id="destination-asia"
+                  >
+                    <div class="navbar-submenu-header">
+                      <a
+                        href="#"
+                        data-dismiss="navbar-submenu"
+                        class="navbar-submenu-back"
+                        >Back</a
+                      >
+                      <a
+                        href="#"
+                        data-dismiss="navbar-menu"
+                        class="navbar-menu-close"
+                        >&times;</a
+                      >
+                    </div>
+                    <div class="navbar-submenu-content-title">Asia</div>
+                    <ul class="navbar-submenu-content">
+                      <li><a href="#">Indonesia</a></li>
+                      <li><a href="#">Japan</a></li>
+                      <li><a href="#">Laos</a></li>
+                      <li><a href="#">Singapore</a></li>
+                      <li><a href="#">Malaysia</a></li>
+                      <li><a href="#">Indonesia</a></li>
+                      <li><a href="#">Japan</a></li>
+                      <li><a href="#">Laos</a></li>
+                      <li><a href="#">Singapore</a></li>
+                      <li><a href="#">Malaysia</a></li>
+                    </ul>
+                  </div>
+                  <div
+                    class="navbar-submenu-content-wrapper"
+                    id="destination-africa"
+                  >
+                    <div class="navbar-submenu-header">
+                      <a
+                        href="#"
+                        data-dismiss="navbar-submenu"
+                        class="navbar-submenu-back"
+                        >Back</a
+                      >
+                      <a
+                        href="#"
+                        data-dismiss="navbar-menu"
+                        class="navbar-menu-close"
+                        >&times;</a
+                      >
+                    </div>
+                    <div class="navbar-submenu-content-title">Africa</div>
+                    <ul class="navbar-submenu-content">
+                      <li><a href="#">South Africa</a></li>
+                      <li><a href="#">Morocco</a></li>
+                      <li><a href="#">Tanzania</a></li>
+                      <li><a href="#">Egypt</a></li>
+                      <li><a href="#">Kenya</a></li>
+                    </ul>
+                  </div>
+                  <div
+                    class="navbar-submenu-content-wrapper"
+                    id="destination-europe"
+                  >
+                    <div class="navbar-submenu-header">
+                      <a
+                        href="#"
+                        data-dismiss="navbar-submenu"
+                        class="navbar-submenu-back"
+                        >Back</a
+                      >
+                      <a
+                        href="#"
+                        data-dismiss="navbar-menu"
+                        class="navbar-menu-close"
+                        >&times;</a
+                      >
+                    </div>
+                    <div class="navbar-submenu-content-title">Europe</div>
+                    <ul class="navbar-submenu-content">
+                      <li><a href="#">Italy</a></li>
+                      <li><a href="#">France</a></li>
+                      <li><a href="#">Spain</a></li>
+                      <li><a href="#">Greece</a></li>
+                      <li><a href="#">Switzerland</a></li>
+                    </ul>
+                  </div>
+                </div>
+              </li>
+              <li>
+                <a href="#" data-toggle="navbar-submenu" data-target="#tours"
+                  >Tours <i class="ri-arrow-down-s-line"></i
+                ></a>
+                <div class="navbar-submenu-wrapper">
+                  <div class="navbar-submenu-menu-wrapper" id="tours">
+                    <div class="navbar-submenu-header">
+                      <a
+                        href="#"
+                        data-dismiss="navbar-submenu"
+                        class="navbar-submenu-back"
+                        >Back</a
+                      >
+                      <a
+                        href="#"
+                        data-dismiss="navbar-menu"
+                        class="navbar-menu-close"
+                        >&times;</a
+                      >
+                    </div>
+                    <ul class="navbar-submenu-menu">
+                      <li>
+                        <a
+                          href="#"
+                          data-toggle="navbar-submenu-content navbar-submenu"
+                          data-target="#tour-asia"
+                          class="active"
+                          >Asia Tour<i class="ri-arrow-right-s-line"></i
+                        ></a>
+                      </li>
+                      <li>
+                        <a
+                          href="#"
+                          data-toggle="navbar-submenu-content navbar-submenu"
+                          data-target="#tour-africa"
+                          >Africa Tour<i class="ri-arrow-right-s-line"></i
+                        ></a>
+                      </li>
+                      <li>
+                        <a
+                          href="#"
+                          data-toggle="navbar-submenu-content navbar-submenu"
+                          data-target="#tour-europe"
+                          >Europe Tour<i class="ri-arrow-right-s-line"></i
+                        ></a>
+                      </li>
+                    </ul>
+                  </div>
+                  <div
+                    class="navbar-submenu-content-wrapper active"
+                    id="tour-asia"
+                  >
+                    <div class="navbar-submenu-header">
+                      <a
+                        href="#"
+                        data-dismiss="navbar-submenu"
+                        class="navbar-submenu-back"
+                        >Back</a
+                      >
+                      <a
+                        href="#"
+                        data-dismiss="navbar-menu"
+                        class="navbar-menu-close"
+                        >&times;</a
+                      >
+                    </div>
+                    <div class="navbar-submenu-content-title">Asia Tour</div>
+                    <ul class="navbar-submenu-content">
+                      <li><a href="#">Indonesia</a></li>
+                      <li><a href="#">Japan</a></li>
+                      <li><a href="#">Laos</a></li>
+                      <li><a href="#">Turkiye</a></li>
+                      <li><a href="#">Swiss</a></li>
+                      <li><a href="#">Mesir</a></li>
+                      <li><a href="#">Uni Emirat Arab</a></li>
+                      <li><a href="#">Korea Selatan</a></li>
+                      <li><a href="#">Singapore</a></li>
+                      <li><a href="#">Malaysia</a></li>
+                    </ul>
+                  </div>
+                  <div class="navbar-submenu-content-wrapper" id="tour-africa">
+                    <div class="navbar-submenu-header">
+                      <a
+                        href="#"
+                        data-dismiss="navbar-submenu"
+                        class="navbar-submenu-back"
+                        >Back</a
+                      >
+                      <a
+                        href="#"
+                        data-dismiss="navbar-menu"
+                        class="navbar-menu-close"
+                        >&times;</a
+                      >
+                    </div>
+                    <div class="navbar-submenu-content-title">Africa Tour</div>
+                    <ul class="navbar-submenu-content">
+                      <li><a href="#">South Africa</a></li>
+                      <li><a href="#">Morocco</a></li>
+                      <li><a href="#">Tanzania</a></li>
+                      <li><a href="#">Egypt</a></li>
+                      <li><a href="#">Kenya</a></li>
+                    </ul>
+                  </div>
+                  <div class="navbar-submenu-content-wrapper" id="tour-europe">
+                    <div class="navbar-submenu-header">
+                      <a
+                        href="#"
+                        data-dismiss="navbar-submenu"
+                        class="navbar-submenu-back"
+                        >Back</a
+                      >
+                      <a
+                        href="#"
+                        data-dismiss="navbar-menu"
+                        class="navbar-menu-close"
+                        >&times;</a
+                      >
+                    </div>
+                    <div class="navbar-submenu-content-title">Europe Tour</div>
+                    <ul class="navbar-submenu-content">
+                      <li><a href="#">Italy</a></li>
+                      <li><a href="#">France</a></li>
+                      <li><a href="#">Spain</a></li>
+                      <li><a href="#">Greece</a></li>
+                      <li><a href="#">Switzerland</a></li>
+                    </ul>
+                  </div>
+                </div>
+              </li>
+              <li>
+                <a href="#">Packages</a>
+              </li>
+              <li>
+                <a href="#">Contact Us</a>
+              </li>
+            </ul>
+          </div>
+          <a href="#" class="navbar-toggle">
+            <i class="ri-menu-line"></i>
+          </a>
+        </div>
+      </div>
+    </nav>
+    <!-- end: Navbar -->
+
+    <!-- start: Header -->
+    <header>
+      <div class="container">
+        <div class="header-image">
+          <img class="active" src="img/hero-bg-1.jpg" alt="" />
+          <img src="img/hero-bg-2.jpeg" alt="" />
+          <img src="img/hero-bg-3.jpeg" alt="" />
+        </div>
+        <div class="header-wrapper">
+          <h1 class="header-title">
+            Discover the world one adventure at a time
+          </h1>
+          <p class="header-description">
+            Discover the world with tour. Explore new destinations and book your
+            next tour today.
+          </p>
+          <form action="" class="header-form">
+            <input
+              type="search"
+              name="search"
+              placeholder="Search for your next adventure..."
+            />
+            <button type="submit" class="btn btn-primary">
+              <i class="ri-search-line"></i> Search
+            </button>
+          </form>
+        </div>
+        <div class="header-image-indicator">
+          <a href="#" class="active"></a>
+          <a href="#"></a>
+          <a href="#"></a>
+        </div>
+      </div>
+    </header>
+    <!-- end: Header -->
+
+    <!-- start: Features -->
+    <section class="travel-for-all">
+      <div class="container">
+        <h2 class="section-title">Travel Is For Everyone</h2>
+
+        <div class="for-all-grid">
+          <div class="for-item">
+            <h4>Solo Travelers</h4>
+            <p>Explore the world on your own terms</p>
+          </div>
+
+          <div class="for-item">
+            <h4>Families</h4>
+            <p>Create memories together</p>
+          </div>
+
+          <div class="for-item">
+            <h4>Couples</h4>
+            <p>Share unforgettable moments</p>
+          </div>
+
+          <div class="for-item">
+            <h4>First-Timers</h4>
+            <p>Your journey starts here</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- end: Features -->
+
+    <!-- start: Destinations -->
+    <section class="services">
+      <div class="container">
+        <h2 class="section-title">What We Provide</h2>
+
+        <div class="services-grid">
+          <div class="service-item">
+            <i class="ri-plane-line"></i>
+            <h4>Flight Booking</h4>
+            <p>Find the best routes for your journey</p>
+          </div>
+
+          <div class="service-item">
+            <i class="ri-hotel-line"></i>
+            <h4>Hotel Reservation</h4>
+            <p>Comfort stays wherever you travel</p>
+          </div>
+
+          <div class="service-item">
+            <i class="ri-map-2-line"></i>
+            <h4>Tour Packages</h4>
+            <p>Curated experiences for every traveler</p>
+          </div>
+
+          <div class="service-item">
+            <i class="ri-car-line"></i>
+            <h4>Car Rental</h4>
+            <p>Flexible mobility at your destination</p>
+          </div>
+
+          <div class="service-item">
+            <i class="ri-shield-check-line"></i>
+            <h4>Travel Insurance</h4>
+            <p>Stay protected on every trip</p>
+          </div>
+
+          <div class="service-item">
+            <i class="ri-customer-service-2-line"></i>
+            <h4>24/7 Support</h4>
+            <p>We’re here whenever you need help</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- end: Destinations -->
+
+    <!-- start: Attractions -->
+    <section class="attractions">
+      <div class="container">
+        <h2 class="section-title">Top Attractions</h2>
+        <div class="attractions-wrapper">
+          <a href="#">
+            <img src="img/att8.jpeg" alt="" />
+            <div class="attraction-content">
+              <div class="attraction-content-title">Big Ben, London</div>
+              <p class="attraction-content-description">
+                Historic icon & city views
+              </p>
+            </div>
+          </a>
+
+          <a href="#">
+            <img src="img/att1.jpeg" alt="" />
+            <div class="attraction-content">
+              <div class="attraction-content-title">Sakura Park, Kyoto</div>
+              <p class="attraction-content-description">
+                Spring bloom experience
+              </p>
+            </div>
+          </a>
+
+          <a href="#">
+            <img src="img/att2.jpeg" alt="" />
+            <div class="attraction-content">
+              <div class="attraction-content-title">Alpine Snow Peaks</div>
+              <p class="attraction-content-description">Winter wonderland</p>
+            </div>
+          </a>
+
+          <a href="#">
+            <img src="img/att3.jpeg" alt="" />
+            <div class="attraction-content">
+              <div class="attraction-content-title">Northern Lights</div>
+              <p class="attraction-content-description">Arctic night magic</p>
+            </div>
+          </a>
+
+          <a href="#">
+            <img src="img/att4.jpeg" alt="" />
+            <div class="attraction-content">
+              <div class="attraction-content-title">Cappadocia</div>
+              <p class="attraction-content-description">
+                Hot air balloon skies
+              </p>
+            </div>
+          </a>
+
+          <a href="#">
+            <img src="img/att5.jpeg" alt="" />
+            <div class="attraction-content">
+              <div class="attraction-content-title">Santorini</div>
+              <p class="attraction-content-description">
+                Sunset over white cliffs
+              </p>
+            </div>
+          </a>
+
+          <a href="#">
+            <img src="img/att6.jpeg" alt="" />
+            <div class="attraction-content">
+              <div class="attraction-content-title">Colosseum, Rome</div>
+              <p class="attraction-content-description">Ancient Roman wonder</p>
+            </div>
+          </a>
+
+          <a href="#">
+            <img src="img/att7.jpeg" alt="" />
+            <div class="attraction-content">
+              <div class="attraction-content-title">Venice Canals</div>
+              <p class="attraction-content-description">Romantic waterways</p>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- start: Testimonial -->
+    <section class="travel-personality">
+      <div class="container">
+        <h2 class="section-title">What Kind of Traveler Are You?</h2>
+
+        <div class="personality-grid">
+          <div class="personality-card">
+            <img src="img/adv1.jpeg" alt="" />
+            <div class="personality-overlay">
+              <h3>The Explorer</h3>
+              <p>You love hidden places & untouched nature</p>
+            </div>
+          </div>
+
+          <div class="personality-card">
+            <img src="img/adv2.jpeg" alt="" />
+            <div class="personality-overlay">
+              <h3>The Dreamer</h3>
+              <p>You chase magical views & sunsets</p>
+            </div>
+          </div>
+
+          <div class="personality-card">
+            <img src="img/adv3.jpeg" alt="" />
+            <div class="personality-overlay">
+              <h3>The Adventurer</h3>
+              <p>You seek adrenaline & wild journeys</p>
+            </div>
+          </div>
+
+          <div class="personality-card">
+            <img src="img/adv4.jpeg" alt="" />
+            <div class="personality-overlay">
+              <h3>The Relaxer</h3>
+              <p>You travel to escape & recharge</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- end: Testimonial -->
+
+    <!-- start: Tours -->
+    <section class="travel-moments">
+      <div class="container">
+        <h2 class="section-title">Moments You’ll Never Forget</h2>
+
+        <div class="moments-grid">
+          <div class="moment-card">
+            <img src="img/att1.jpeg" alt="" />
+            <div class="moment-overlay">
+              <h3>Watching Sakura in Kyoto</h3>
+              <p>Feel the calm of spring bloom</p>
+            </div>
+          </div>
+
+          <div class="moment-card">
+            <img src="img/att3.jpeg" alt="" />
+            <div class="moment-overlay">
+              <h3>Chasing Northern Lights</h3>
+              <p>Experience the magic of the sky</p>
+            </div>
+          </div>
+
+          <div class="moment-card">
+            <img src="img/att4.jpeg" alt="" />
+            <div class="moment-overlay">
+              <h3>Floating in Cappadocia</h3>
+              <p>Sunrise from the sky</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- end: Tours -->
+
+    <!-- CTA: Trip Designer -->
+    <section class="trip-designer">
+      <div class="container">
+        <div class="designer-box">
+          <!-- Title -->
+          <div class="designer-header">
+            <h2>Create Your Perfect Journey</h2>
+            <p>Customize your trip in just a few steps</p>
+          </div>
+
+          <!-- Steps -->
+          <div class="trip-steps">
+            <div class="step active">Style</div>
+            <div class="step">Time</div>
+            <div class="step">People</div>
+            <div class="step">Budget</div>
+          </div>
+
+          <!-- FORM -->
+          <form class="designer-form">
+            <!-- STEP 1 -->
+            <div class="form-section">
+              <h4>1. Choose Your Travel Style</h4>
+              <div class="choice-group">
+                <button type="button">Adventure</button>
+                <button type="button">Relax</button>
+                <button type="button">Romantic</button>
+                <button type="button">Family</button>
+                <button type="button">Luxury</button>
+              </div>
+            </div>
+
+            <!-- STEP 2 -->
+            <div class="form-section">
+              <h4>2. Travel Time & Pace</h4>
+
+              <div class="form-row">
+                <div class="input-group">
+                  <label>Travel Date</label>
+                  <input type="date" />
+                </div>
+
+                <div class="input-group">
+                  <label>Pace</label>
+                  <div class="choice-group small">
+                    <button type="button">Slow</button>
+                    <button type="button">Balanced</button>
+                    <button type="button">Fast</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- STEP 3 -->
+            <div class="form-section">
+              <h4>3. Who’s Traveling?</h4>
+
+              <div class="form-row">
+                <div class="input-group">
+                  <label>Travellers</label>
+                  <select>
+                    <option>Solo</option>
+                    <option>Couple</option>
+                    <option>Family</option>
+                    <option>Group</option>
+                  </select>
+                </div>
+
+                <div class="input-group">
+                  <label>Destination</label>
+                  <input type="text" placeholder="e.g Bali, Japan, Europe" />
+                </div>
+              </div>
+            </div>
+
+            <!-- STEP 4 -->
+            <div class="form-section">
+              <h4>4. What Matters Most?</h4>
+              <div class="choice-group priority">
+                <button type="button">🏝️ Scenery</button>
+                <button type="button">🍜 Food</button>
+                <button type="button">🏛️ Culture</button>
+                <button type="button">🛍️ Shopping</button>
+                <button type="button">🎢 Activities</button>
+              </div>
+            </div>
+
+            <!-- SUBMIT -->
+            <div class="form-footer">
+              <p>Your trip will be tailored based on your preferences.</p>
+              <button type="submit" class="btn-primary">Design My Trip</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- start: Footer -->
+    <footer>
+      <div class="container">
+        <div class="footer-links">
+          <!-- 1. Popular Destinations -->
+          <div>
+            <div class="footer-links-title">Popular Destinations</div>
+            <ul class="footer-links-list">
+              <li><a href="#">Lapland, Finland – Aurora Hunting</a></li>
+              <li><a href="#">Kyoto, Japan – Sakura Season</a></li>
+              <li><a href="#">Iceland – Ice Cave Exploration</a></li>
+              <li><a href="#">Bali, Indonesia – Beach & Culture</a></li>
+              <li><a href="#">Cappadocia – Hot Air Balloon</a></li>
+            </ul>
+          </div>
+
+          <!-- 2. Travel Services -->
+          <div>
+            <div class="footer-links-title">Travel Services</div>
+            <ul class="footer-links-list">
+              <li><a href="#">Flight Booking</a></li>
+              <li><a href="#">Hotel Booking</a></li>
+              <li><a href="#">Tour Packages</a></li>
+              <li><a href="#">Car Rental</a></li>
+              <li><a href="#">Travel Insurance</a></li>
+            </ul>
+          </div>
+
+          <!-- 3. Activities -->
+          <div>
+            <div class="footer-links-title">Activities</div>
+            <ul class="footer-links-list">
+              <li><a href="#">Hiking & Trekking</a></li>
+              <li><a href="#">Snorkeling & Diving</a></li>
+              <li><a href="#">Safari Adventure</a></li>
+              <li><a href="#">Cultural Tours</a></li>
+              <li><a href="#">Food & Culinary Trips</a></li>
+            </ul>
+          </div>
+
+          <!-- 4. Support -->
+          <div>
+            <div class="footer-links-title">Support</div>
+            <ul class="footer-links-list">
+              <li><a href="#">Help Center</a></li>
+              <li><a href="#">Refund & Cancellation</a></li>
+              <li><a href="#">Contact Support</a></li>
+              <li><a href="#">Travel Safety Tips</a></li>
+              <li><a href="#">FAQ</a></li>
+            </ul>
+          </div>
+
+          <!-- 5. Company & Legal (digabung biar 5 kolom saja) -->
+          <div>
+            <div class="footer-links-title">Company & Legal</div>
+            <ul class="footer-links-list">
+              <li><a href="#">About Us</a></li>
+              <li><a href="#">Careers</a></li>
+              <li><a href="#">Press & Media</a></li>
+              <li><a href="#">Partner With Us</a></li>
+              <li><a href="#">Investor Relations</a></li>
+              <li><a href="#">Terms & Conditions</a></li>
+              <li><a href="#">Privacy Policy</a></li>
+              <li><a href="#">Cookie Policy</a></li>
+              <li><a href="#">Security</a></li>
+              <li><a href="#">Licenses</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <div class="footer-social">
+            <a href="#"><i class="ri-facebook-fill"></i></a>
+            <a href="#"><i class="ri-instagram-fill"></i></a>
+            <a href="#"><i class="ri-twitter-fill"></i></a>
+            <a href="#"><i class="ri-linkedin-fill"></i></a>
+            <a href="#"><i class="ri-youtube-fill"></i></a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- end: Footer -->
+
+    <script src="script.js"></script>
+  </body>
+</html>
